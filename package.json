@@ -1,0 +1,23 @@
+{
+  "name": "e2e-testing-lab",
+  "version": "1.0.0",
+  "description": "Beginner → Level 2 E2E demo: Cypress, Playwright, Selenium",
+  "private": true,
+  "scripts": {
+    "cypress:open": "env -u ELECTRON_RUN_AS_NODE CYPRESS_CACHE_FOLDER=\"$HOME/Library/Caches/Cypress\" cypress open",
+    "cypress:run": "env -u ELECTRON_RUN_AS_NODE CYPRESS_CACHE_FOLDER=\"$HOME/Library/Caches/Cypress\" cypress run",
+    "cypress:level2": "env -u ELECTRON_RUN_AS_NODE CYPRESS_CACHE_FOLDER=\"$HOME/Library/Caches/Cypress\" cypress run --spec 'cypress/e2e/level2/**/*.cy.js'",
+    "playwright:test": "playwright test",
+    "playwright:ui": "playwright test --ui",
+    "playwright:level2": "playwright test playwright/level2",
+    "selenium:test": "node selenium/login.spec.js",
+    "selenium:level2": "node selenium/level2/run.js",
+    "test:all": "npm run cypress:run && npm run playwright:test && npm run selenium:test && npm run selenium:level2",
+    "test:level2": "npm run cypress:level2 && npm run playwright:level2 && npm run selenium:level2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "cypress": "^14.5.0",
+    "selenium-webdriver": "^4.33.0"
+  }
+}

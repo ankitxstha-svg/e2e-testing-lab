@@ -1,0 +1,9 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+test-results/
+playwright-report/
+blob-report/
+.DS_Store
+*.log
+.pytest_cache/
