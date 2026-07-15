@@ -14,6 +14,8 @@ To run quickly after `npm install` and `npx playwright install chromium`:
 - `npm run selenium:test`
 - `npm run test:level2` (Level 2)
 
+Note: the public practice site (the-internet.herokuapp.com) occasionally returns 503. If that happens, retry later — the suites are written against that site’s login/dropdown flows.
+
 I’d appreciate any feedback if useful. Either way, I wanted to show I’m proactive about closing knowledge gaps.
 
 Thanks again,
